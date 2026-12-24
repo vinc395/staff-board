@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Staff Board</string>
+    <string name="connect_title">Connect to your team</string>
+    <string name="connect_words">Whoever looks after Staff Board has the address. In the office it comes with a connection code, both under Settings, Other computers.</string>
+    <string name="address">Address</string>
+    <string name="address_hint">board.example.com or 192.168.1.20</string>
+    <string name="code">Connection code</string>
+    <string name="code_hint">Only for an address in the office</string>
+    <string name="connect">Connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="back_to_boards">Back to the boards</string>
+    <string name="not_reached">Staff Board can\'t be reached</string>
+    <string name="not_reached_words">Is this device on the internet, or in the office\'s Wi-Fi?</string>
+    <string name="server_off_words">The address answers, but the server behind it doesn\'t. Is the computer it runs on switched on?</string>
+    <string name="wrong_server">This server isn\'t yours</string>
+    <string name="wrong_server_words">Something at this address shows another certificate than your office\'s. Nothing was sent to it. If the server was set up anew, connect again with its new code.</string>
+    <string name="no_webview">This device can\'t show the pages</string>
+    <string name="no_webview_words">Android System WebView is missing, turned off or being updated. Look for it in the Play Store or under Settings, Apps, then try again.</string>
+    <string name="page_stopped">The page stopped</string>
+    <string name="page_stopped_words">It may have needed more memory than this device has free. Close some other apps, then try again.</string>
+    <string name="try_again">Try again</string>
+    <string name="other_address">Another address</string>
+    <string name="channel_news">Cards, mentions and dates</string>
+    <string name="channel_line">Connection to the server</string>
+    <string name="channel_line_words">Android shows this while Staff Board listens for notifications. It can be turned off here without missing any.</string>
+    <string name="listening">Listening for notifications</string>
+    <string name="waiting_line">No connection to the server right now</string>
+    <string name="signed_out">Sign in again to get notifications</string>
+    <string name="signed_out_words">This device isn\'t registered with Staff Board any more.</string>
+    <string name="stopped">Notifications have stopped</string>
+    <string name="stopped_words">Android closed the connection to your team\'s server. Tap to go on.</string>
+    <string name="downloading">Getting the file…</string>
+    <string name="not_downloaded">The file didn\'t arrive. Try again.</string>
+    <string name="no_app">No app on this device can open this file. It is in Downloads.</string>
+    <string name="no_app_old">No app on this device can open this file.</string>
+    <string name="update_there">The new version is in Downloads. Open it there to install it.</string>
+    <string name="nothing_opens">No app on this device can open that.</string>
+    <string name="add_a_file">Add a file</string>
+</resources>

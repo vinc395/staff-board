@@ -1,0 +1,16 @@
+[package]
+name = "board-store"
+description = "Staff Board: the database and its rules. It knows nothing of the web."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+hex.workspace = true
+rusqlite.workspace = true

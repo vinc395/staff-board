@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Staff Board user guide</title><link rel="stylesheet" href="guide.css"></head><body>
+<div class="cover"><img src="../../app/assets/logo.svg" alt=""><h1>Staff Board</h1><p>Boards, lists and cards for a team, on your own computer. User guide for version {{version}}.</p>
+<ol class="toc"><li><a href="#start">1. Set it up</a></li><li><a href="#boards">2. Boards and cards</a></li><li><a href="#trello">3. Bring boards over from Trello</a></li><li><a href="#phones">4. Phones and tablets</a></li><li><a href="#told">5. Notifications</a></li><li><a href="#outside">6. From outside the office: Cloudflare Tunnel</a></li><li><a href="#ai">7. The AI assistant (MCP)</a></li><li><a href="#care">8. Backup, updates and trouble</a></li></ol></div>
+
+<section id="start"><h2>1. Set it up</h2>
+<p>The boards are kept in one place, the <b>main copy</b>. Every other computer, phone and tablet works with it live. The main copy should be a computer that is always on.</p>
+<h3>The main copy</h3>
+<ol><li>Open <code>Staff-Board-Setup-{{version}}.exe</code>. Windows may warn because the installer isn't signed: choose <b>More info</b>, then <b>Run anyway</b>.</li><li>Choose <b>Install for all users</b>, then <b>The main copy (the server)</b>. Staff Board then runs as a Windows service, also when nobody is signed in.</li><li>Staff Board opens. Give your team's name and make the first owner. An owner looks after people, settings and backups.</li></ol>
+<p>For a small team, any computer can be the main copy without the service: install it for yourself, and choose <b>Keep the boards on this computer</b> at the first start. The boards can then be reached while Staff Board is open there.</p>
+<h3>The people</h3>
+<p>Under <b>Settings, People</b>, an owner adds everyone with a username. Staff Board shows a first password once; whoever gets it chooses their own at the first sign-in.</p>
+<h3>Other computers</h3>
+<p>On the main copy, <b>Settings, Other computers</b> shows an address and a <b>connection code</b>. Open the same installer on the other computer, choose <b>Another computer</b>, and type both. The code proves that it is really your server; it isn't a password.</p>
+<p>Any browser works too, at <code>https://</code> and the address with <code>:8773</code>. It warns once, because it doesn't know your server's own certificate.</p>
+<h3>Only looking</h3>
+<p>The Start menu has <b>Staff Board demonstration</b>, with a made-up team. It is kept apart from real boards, and <b>Remove it</b> at the top takes it away.</p>
+</section>
+
+<section id="boards"><h2>2. Boards and cards</h2>
+<img class="wide" src="img/board.png" alt="A board with lists and cards">
+<p>A board has lists, and a list has cards. Drag a card to another list or place. On a phone, hold it for a moment first. Without dragging: open the card and choose its list at the top.</p>
+<ul><li><b>Who sees a board:</b> everyone, or only the people added to it. This is in the board's menu (the three dots), like its colour, labels, archived cards and activity.</li><li><b>Filter</b> shows the cards of someone, with a label, with words in the title, or overdue.</li><li>The circle on a card marks it as done.</li><li>What someone changes shows on everyone's screen at once.</li></ul>
+<h3>On a card</h3>
+<img class="wide" src="img/card.png" alt="An open card">
+<ul><li>People, labels, a start, and a due day with or without a time.</li><li>A description and checklists.</li><li>Files up to 50 MB: drop them on the card, or paste a picture. On a phone, take a photo.</li><li>Comments. <code>@username</code> tells someone.</li><li>The eye follows a card without being on it.</li><li>The three dots: add a checklist, send someone a reminder, copy or move the card (also to another board), copy the link, archive the card. An archived card can be brought back from the board's menu, or deleted for good there.</li><li>The three dots of a checklist item move it up or down, or make it a card of its own.</li></ul>
+<h3>Work that comes back</h3>
+<p>A card with a due date can <b>repeat</b>: every day, working day, week, two weeks, month, three months or year. When it is completed, the next one is made in its place, with the next date and an unticked checklist.</p>
+<h3>Whole lists and boards</h3>
+<p>The three dots of a list sort its cards, move all of them, or archive the completed ones. The board's menu has <b>Copy this board</b>, for example for the next project with the same steps, and <b>Save as a table</b> for Excel.</p>
+<h3>With the keyboard</h3>
+<p><kbd>?</kbd> shows all keys. The arrows go from card to card, <kbd>n</kbd> adds one, <kbd>c</kbd> completes it, <kbd>m</kbd> moves it, <kbd>f</kbd> filters.</p>
+<h3>Across all boards</h3>
+<p><b>My work</b> has every card that is yours, by date. <b>Calendar</b> shows what is due. <b>Search</b> (the key <code>/</code>) finds words in titles, descriptions and comments.</p>
+<img class="wide less" src="img/calendar.png" alt="The calendar">
+<p><b>In your own calendar:</b> <b>Settings, Calendar</b> makes an address for Outlook, Google Calendar or a phone. Your cards with a date then show there. The address is a secret: whoever has it can read those titles and dates. For Google, Outlook.com and phones outside the office, outside access (chapter 6) must be on.</p>
+</section>
+
+<section id="trello"><h2>3. Bring boards over from Trello</h2>
+<ol><li>In Trello, open the board's menu, then <b>Print, export and share</b>, then <b>Export as JSON</b>. A workspace export with several boards (a zip file) works too.</li><li>In Staff Board: <b>Settings, Bring over from Trello</b>, and choose the file.</li><li>Staff Board shows what is in it. Say who is who; nothing is written yet.</li><li>Press the button to bring it over.</li></ol>
+<p>Lists, cards, descriptions, labels, dates, checklists, comments with their writers, and archived cards come along. Files stay at Trello: the card gets a link. Bringing the same board over again adds what is new and leaves cards that are here already as they are.</p>
+<p>Project files of the earlier Staff Board candidate (ending in <code>.taskcraft.zip</code>) are read in the same way.</p>
+</section>
+
+<section id="phones"><h2>4. Phones and tablets</h2>
+<div class="phones"><figure><img src="img/phone-board.png" alt="A board on a phone"><figcaption>One list at a time: swipe to the next</figcaption></figure><figure><img src="img/phone-card.png" alt="A card on a phone"><figcaption>A card</figcaption></figure><figure><img src="img/phone-mine.png" alt="My work on a phone"><figcaption>My work</figcaption></figure></div>
+<h3>Android 8 or later: the app</h3>
+<ol><li>On the main copy, open <b>Settings, Other computers</b>, and scan the first code with the phone's camera. The phone gets the app from your own server. Android asks once whether the browser may install apps.</li><li>Scan the second code. The app opens with the address filled in: press <b>Connect</b> and sign in.</li><li>Choose <b>Turn on</b> when the app offers notifications. Android then asks whether the app may always run in the background: allow it, so nothing arrives late.</li></ol>
+<p>Instead of the first code, you can also send the file <code>Staff Board.apk</code> to the phone. With an address in the office the app works in the office's Wi-Fi. With an outside address (chapter 6) it works everywhere.</p>
+<h3>iPhone and iPad</h3>
+<ol><li>This needs an outside address (chapter 6). Open it in <b>Safari</b> and sign in.</li><li>Choose <b>Share</b>, then <b>Add to Home Screen</b>.</li><li>Open Staff Board from the Home Screen, and turn notifications on there. (iOS 16.4 or later)</li></ol>
+<p>There is also an app for iOS 18 or later, to build yourself with <b>xtool</b>. It needs your own Apple account, and for notifications a paid developer account. The steps are in <code>mobile/ios/README.md</code> in the source code.</p>
+<h3>Tablets</h3>
+<img class="wide" src="img/tablet-board.png" alt="A board on a tablet">
+</section>
+
+<section id="told"><h2>5. Notifications</h2>
+<div class="phones"><figure><img src="img/phone-news.png" alt="Notification settings on a phone"></figure><div style="flex:2">
+<p>Each person turns them on under <b>Settings, Notifications</b>, on every device where they want them. <b>Send a trial notification</b> shows whether it works.</p>
+<p>You are told when someone gives you a card, mentions you, writes on your cards or changes them, and before something of yours is due. You choose which of these.</p>
+<p><b>Quiet hours</b> keep what comes at night until the morning. A <b>daily summary</b> lists what is due today and tomorrow, and what is overdue; you choose when it comes.</p>
+<p>Nobody is told of what they did themselves. What you have read on one device goes away on the others.</p></div></div>
+<h3>How they travel</h3>
+<table><tr><th>Device</th><th>Way</th><th>Needs</th></tr><tr><td>Android app</td><td>A line of its own to your server. Nobody is in between.</td><td>Nothing else; no Google or Firebase account</td></tr><tr><td>Browsers on a computer or Android</td><td>The browser's push service, with contents only that browser can read</td><td>Internet on the server, and the https address from outside</td></tr><tr><td>iPhone, from the Home Screen</td><td>Apple's push service for websites, contents locked in the same way</td><td>The https address from outside</td></tr><tr><td>iPhone app built with xtool</td><td>Apple's push service</td><td>A paid Apple developer account; its key goes under Settings, iPhone app</td></tr><tr><td>The Windows program</td><td>Shown by Windows while Staff Board is open, also beside the clock</td><td>Nothing else</td></tr></table>
+<p class="note">The Android app shows a quiet line "Listening for notifications": Android demands it of apps that stay connected. You can hide that one line in Android's settings, under the channel "Connection to the server", without missing anything.</p>
+</section>
+
+<section id="outside"><h2>6. From outside the office: Cloudflare Tunnel</h2>
+<p>With a tunnel, everyone reaches the boards from anywhere at a secure address of your own. No port of your router is opened: your computer calls Cloudflare. The steps are also in the program, under <b>Settings, Outside access</b>.</p>
+<ol><li><b>Install cloudflared</b>, Cloudflare's own free program, on the main copy. In a Command Prompt:<pre>winget install --id Cloudflare.cloudflared</pre></li><li><b>Try it:</b> <b>Start a trial</b> gives an address with random words, without any account. It changes every time.</li><li><b>For good:</b> in a free Cloudflare account that has your domain, open <b>Networking, Tunnels</b>, and create a tunnel. Add a published application with an address you choose, for example <code>board.example.com</code>, and the service <code>http://localhost:8770</code>.</li><li>Cloudflare shows a command with a long token. Paste it in Staff Board and press <b>Start the tunnel</b>. The token is kept encrypted.</li><li>Type your address, press <b>Save</b>, and tick <b>Let people in at this address</b>.</li></ol>
+<h3>Keep it safe</h3>
+<ul><li>Turn on the <b>second step</b> for your own account first: <b>Settings, Your account</b>. Then tick <b>Only with a second step</b>, so a password alone isn't enough from outside.</li><li>Server settings, backups and the tunnel can only be changed inside the office.</li><li>Staff Board answers only to the one address you typed, and slows down whoever guesses passwords.</li><li><b>Settings, Security record</b> shows an owner who signed in and from where, wrong passwords, and changes to who may do what. Everyone is told when someone signs in with their name on a new device.</li><li>A new password ends the sign-ins, assistants, calendar address and notifications of all other devices. Do this when a phone is lost.</li></ul>
+</section>
+
+<section id="ai"><h2>7. The AI assistant (MCP)</h2>
+<img class="wide" src="img/ai.png" alt="The page AI assistant">
+<p>An AI app such as Claude can look at your boards and work on them. You can ask: <i>what is overdue this week?</i> or <i>make a card for each point of these notes</i>.</p>
+<ol><li>In Staff Board's window on the computer with the AI app, open <b>Settings, AI assistant</b>.</li><li>Choose whether it may change things, press <b>Connect this computer</b>, and type your password.</li><li>Close Claude Desktop completely, also beside the clock, and open it again.</li></ol>
+<p>This works on the main copy and on every other computer. For Claude Code and other apps, the page shows what to type.</p>
+<ul><li>The assistant sees and changes only what you may. What it does is marked in the history.</li><li>It can't delete boards, change people, or touch settings.</li><li><b>End</b> on the same page takes a key away at once.</li><li>What is on the cards you ask about goes to the AI app you use.</li></ul>
+<p>From computers outside the office it works when an owner ticks <b>AI assistants too</b> under Outside access. Connectors on the claude.ai website ask for a different kind of sign-in, and can't be used yet.</p>
+</section>
+
+<section id="care"><h2>8. Backup, updates and trouble</h2>
+<h3>Backup</h3>
+<p>Every night Staff Board makes a backup with all files, and keeps two weeks of them. Under <b>Settings, Backup</b>, choose a folder on <b>another disk or computer</b>: a backup beside the boards doesn't help when the computer breaks. When Staff Board runs as a Windows service, a folder on another computer must let <i>this computer</i> write there, not only you. If that isn't possible, use a second or external disk. Owners are told when backups stop working.</p>
+<p>To bring one back, close Staff Board, or stop its service. Then, in a Command Prompt in the folder where Staff Board is installed:</p>
+<pre>staff-board-cli service stop
+staff-board-cli restore "D:\Backup" --replace
+staff-board-cli service start</pre>
+<p>The boards that were there are moved aside, not deleted. Leave out the lines with <code>service</code> when it doesn't run as one.</p>
+<h3>From this computer to a server</h3>
+<p>You began with <b>Keep the boards on this computer</b>, and now want the service, here or on another computer: make a backup under <b>Settings, Backup</b>, and close Staff Board. Install <b>The main copy (the server)</b>, and bring the backup back there with the three lines above.</p>
+<h3>Updates</h3>
+<p>Make a backup, then open the new installer on the main copy, then on the others. On Android, <b>Settings, About</b> in the app offers the new version; it is installed over the old one.</p>
+<h3>When something doesn't work</h3>
+<table><tr><th>What</th><th>Do this</th></tr>
+<tr><td>Another computer says "Waiting for the main copy"</td><td>Is the main copy on, and is this computer in the office's network? Has the address changed? The page lets you type the new one.</td></tr>
+<tr><td>Windows asks about its firewall</td><td>Allow Staff Board on private networks.</td></tr>
+<tr><td>The Android app gets notifications late</td><td>In Android's settings for the app, under Battery, choose Unrestricted. Some makers have another list of apps that may start by themselves.</td></tr>
+<tr><td>A browser doesn't offer notifications</td><td>Browsers want the https address from outside for that, not the office address with its warning.</td></tr>
+<tr><td>Someone forgot their password</td><td>An owner gives a new first one under Settings, People.</td></tr>
+<tr><td>The only owner forgot theirs</td><td>On the main copy: <code>staff-board-cli reset-password username</code>. With <code>--no-second-step</code> when their phone is lost too.</td></tr>
+<tr><td>A message with a reference like "K7PM4X"</td><td>Settings, Problems has what happened, to pass on to whoever looks after the program.</td></tr></table>
+</section>
+</body></html>

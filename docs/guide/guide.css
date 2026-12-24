@@ -1,0 +1,27 @@
+@page { size: A4; margin: 17mm 17mm 18mm; @bottom-center { content: counter(page); font: 9pt "Segoe UI", sans-serif; color: #6b665e; } }
+@page :first { @bottom-center { content: ""; } }
+* { box-sizing: border-box; }
+body { font: 10.5pt/1.5 "Segoe UI", system-ui, sans-serif; color: #1f1d1a; margin: 0; }
+h1, h2, h3 { line-height: 1.2; break-after: avoid; }
+h2 { font-size: 19pt; margin: 0 0 4mm; padding-top: 3mm; border-top: 1.2mm solid #b43403; }
+h3 { font-size: 12.5pt; margin: 6mm 0 1.5mm; }
+section { break-before: page; }
+p, ul, ol { margin: 0 0 3mm; }
+ul, ol { padding-left: 6mm; }
+li { margin-bottom: 1.2mm; }
+code { font: 9.5pt Consolas, monospace; background: #f1efea; padding: .3mm 1.2mm; border-radius: 1mm; }
+pre { font: 9.5pt/1.45 Consolas, monospace; background: #f1efea; padding: 3mm 4mm; border-radius: 1.5mm; white-space: pre-wrap; margin: 0 0 3mm; break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 4mm; break-inside: avoid; }
+th, td { text-align: left; vertical-align: top; padding: 1.6mm 3mm 1.6mm 0; border-bottom: .2mm solid #d8d4cb; }
+th { font-weight: 600; }
+a { color: #a23003; }
+img.wide { width: 100%; border: .2mm solid #d8d4cb; border-radius: 1.5mm; margin: 1mm 0 4mm; break-inside: avoid; }
+.phones { display: flex; gap: 6mm; margin: 2mm 0 4mm; break-inside: avoid; }
+.phones figure { margin: 0; flex: 1; } .phones img { width: 100%; border: .2mm solid #d8d4cb; border-radius: 3mm; }
+figcaption { font-size: 9pt; color: #6b665e; }
+.note { background: #fdf0ea; padding: 3mm 4mm; border-radius: 1.5mm; margin: 0 0 4mm; break-inside: avoid; }
+.cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; }
+.cover img { width: 26mm; margin-bottom: 8mm; } .cover h1 { font-size: 34pt; margin: 0 0 3mm; } .cover p { font-size: 13pt; color: #5a554d; max-width: 120mm; }
+.toc { list-style: none; padding: 0; columns: 1; margin-top: 12mm; font-size: 11pt; } .toc a { color: inherit; text-decoration: none; }
+img.less { width: 82%; }
+kbd { border: .2mm solid #b9b3a7; border-radius: .8mm; padding: 0 1.2mm; font-family: Consolas, monospace; font-size: 9pt; background: #faf8f4; }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#121110</color>
+    <color name="surface">#1E1D1B</color>
+    <color name="ink">#F2F0EC</color>
+    <color name="faint">#B4AFA6</color>
+    <color name="line">#4B4843</color>
+    <color name="rust">#FF8A4C</color>
+    <color name="on_rust">#2A0E00</color>
+    <color name="bad">#FF9DB4</color>
+</resources>

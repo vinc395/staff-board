@@ -1,0 +1,8 @@
+version: 1
+# Apple wants a name nobody else uses: put your own here, or give it to build.sh.
+bundleID: com.example.staffboard
+product: StaffBoard
+infoPath: Info.plist
+iconPath: icon.png
+# Apple's push service is only for paid developer accounts. build.sh --free leaves this line out.
+entitlementsPath: StaffBoard.entitlements

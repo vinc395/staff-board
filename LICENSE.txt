@@ -1,0 +1,90 @@
+STAFF BOARD CLIENT LICENCE
+Version 1.0, 24 December 2026
+
+Copyright (c) 2026 [your name or business name]. All rights reserved, except as
+set out below.
+
+Licensor:  [your name or business name], who owns the copyright in Staff Board
+Client:    [client's business name]
+
+This licence covers Staff Board: the installed programs, the apps for phones and
+tablets, their source code and their documentation, together "the Software". It
+applies to the copy the Licensor supplied to the Client and to every copy the
+Client makes of it.
+
+
+1. What the Client may do
+
+   (a) Install and use the Software on any number of its own computers, phones
+       and tablets, for any number of its employees and for the people it works
+       with, to organise its own work.
+   (b) Change the source code and build its own versions of the Software, to use
+       under this licence.
+   (c) Have its employees and contractors install, run, change or support the
+       Software for the Client, as long as they keep to this licence.
+   (d) Make backup copies.
+
+   These rights do not expire, and keeping them costs nothing further, unless a
+   written agreement between the Licensor and the Client says otherwise.
+
+
+2. What the Client may not do
+
+   (a) Sell, rent, lend, give or otherwise pass on the Software, changed or not,
+       to any other person or business.
+   (b) Run the Software as a service for other businesses.
+   (c) Publish the source code, or share it with anyone other than the Client's
+       own employees and contractors.
+   (d) Remove or change this licence or the copyright notices in the Software.
+
+
+3. Ownership
+
+   The Licensor keeps the copyright in the Software. This licence gives the
+   Client the right to use it; it does not transfer ownership. Changes made by
+   or for the Client belong to the Client, but can only be used together with
+   the Software under this licence.
+
+
+4. The Client's boards
+
+   What the Client keeps in Staff Board belongs to the Client. It is stored on
+   the Client's own computers, and the Licensor has no access to it unless the
+   Client gives it.
+
+
+5. Other people's material
+
+   The Software is built with open-source parts that keep their own licences:
+   see THIRD-PARTY.txt, which comes with it. This licence does not change their
+   terms. Trello, Cloudflare, Android, iPhone and Windows are trademarks of
+   their owners, who have nothing to do with Staff Board.
+
+
+6. No warranty
+
+   The Software is provided "as is", without any warranty. The Client is
+   responsible for keeping backups. Support and updates are not part of this
+   licence unless agreed separately in writing.
+
+
+7. Liability
+
+   As far as the law allows, the Licensor is not liable for indirect or
+   consequential loss, or for the loss of data, arising from the use of the
+   Software. The Licensor's total liability under this licence is limited to the
+   amount the Client paid for the Software.
+
+
+8. Ending this licence
+
+   If the Client breaks section 2 and does not put it right within 30 days of
+   written notice from the Licensor, this licence ends and the Client must stop
+   using the Software. The Client may keep its own data, including backups.
+
+
+9. Other agreements
+
+   If the Licensor and the Client have signed a written agreement about the
+   Software, that agreement takes priority wherever it differs from this
+   licence.
