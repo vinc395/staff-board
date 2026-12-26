@@ -23,6 +23,12 @@ In Ubuntu (WSL: `wsl --install -d Ubuntu-24.04`):
 2. `sudo apt install usbmuxd` to talk to an iPhone over USB. In WSL the phone has to be handed over
    first, in PowerShell as administrator, with [usbipd](https://github.com/dorssel/usbipd-win):
    `usbipd list`, `usbipd bind --busid <id>`, `usbipd attach --wsl --busid <id>`.
+   **This may not work:** with some iPhones, xtool in WSL stops at "Connecting" or with `muxError`,
+   because large pieces of data don't get through usbipd. It is an
+   [open fault](https://github.com/xtool-org/xtool/issues/19), where others also describe a way around it
+   through iTunes. Or leave out WSL's USB: a signing program on Windows, such as
+   [Sideloadly](https://sideloadly.io/), can sign the `.ipa` of a release with your Apple account and
+   install it. Neither way has been tried with this app yet.
 3. xtool, from <https://github.com/xtool-org/xtool/releases>, made executable and put in the PATH as
    `xtool`. (Or unpack both without installing: `~/ios-tools/swift` and `~/ios-tools/xtool/xtool`.
    `build.sh` looks there.)
@@ -45,9 +51,13 @@ General, VPN & Device Management. Developer Mode must be on (Settings, Privacy &
 
 1. On <https://developer.apple.com/account>, under Certificates, Identifiers & Profiles, Keys, make a
    key with Apple Push Notifications service, and download its `.p8` file.
-2. In Staff Board, on the main copy: Settings, iPhone app. Choose the file, type the Key ID, your Team
-   ID and the app's name from above, and leave "put on the phone with xtool or Xcode" on.
-3. In the app: Settings, Notifications, Turn on, then send yourself a trial.
+2. On the same pages, under Identifiers, look up the app's full name. xtool puts `XTL-` and some letters
+   and digits in front of yours when it signs: `XTL-....com.yourname.staffboard`. It is there once the app
+   was put on a phone.
+3. In Staff Board, on the main copy: Settings, iPhone app. Choose the file, type the Key ID and your Team
+   ID, and as Bundle ID that full name with `XTL-`, not the one in `xtool.yml`: with the short one, Apple
+   refuses the notifications. Leave "put on the phone with xtool or Xcode" on.
+4. In the app: Settings, Notifications, Turn on, then send yourself a trial.
 
 ## What has been checked
 
